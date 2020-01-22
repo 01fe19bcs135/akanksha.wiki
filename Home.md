@@ -30,19 +30,19 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 ----------------------------------
 
 
-List of Objectives
+## List of Objectives
 1. Semi-automatic or automatic device capable of sweeping the floor clean.
 2. Motile and durable.
 3. Must have a rechargeable battery.
 4. Must be light weight and easy to use.
  
-List of Constraints
+## List of Constraints
 1. 1ft*1ft in size.
 2. Area to clean should be 4ft*4ft.
 3. The machine should be delivered within 3 months.
 4. Max cost should be Rs 3000.
 
-List of Constraints
+## List of Constraints
 1. A dust collector must be there.
 2. It should have lightweight and durable wheels.
 3. It should move right, left, back and forth.
