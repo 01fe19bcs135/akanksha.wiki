@@ -49,6 +49,11 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 4. It should avoid obstacles.
 
 
+Problem definition version 1.1
+Design a semi-automatic or automatic robot that runs on a battery and can sweep a smooth surface.The machine should be compact.Dimensions should 1ft*1ft and should work for 3 hours continuously. It should also collect the dust.Maximum cost of the machine should be Rs 3000. The machine should detect an obstacle and try to avoid it.
+   
+
+
 
 
 
