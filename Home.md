@@ -25,7 +25,18 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 13|What additional features you want?|It should avoid obstacles|Function
 14|How you want your machine to work?|It should collect dust as it moves.|Objective
 15|How you want to power it?|It should have a rechargeable battery|Objective
-16|Do you want an option for mopping?|Removing dust is the primary requirement if feasible design for mopping|Objective 
+16|Do you want an option for mopping?|Removing dust is the primary requirement if feasible design for mopping|Objective
+17|What is your budget?|Rs 3000 max|
+----------------------------------
+
+
+List of Objectives
+1. Semi-automatic or automatic device capable of sweeping the floor clean.
+2. Motile and durable.
+3. Must have a rechargeable battery.
+4. Must be light weight and easy to use.
+ 
+
 
 
 
