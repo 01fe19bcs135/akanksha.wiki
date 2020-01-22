@@ -12,4 +12,14 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 ----|----|-----|---
 1|What kind of machine you are in need?|I am need of a easy to use floor cleaning bot.|Objective 
 2|What kind of floor you want the machine to clean?|Smooth tiles.|Objective 
+3|What should be the dimensions?|1ft*1ft|Constraint 
+4|What should be the weight of the machine?|As light as possible|Objective 
+5|How much area you want it to clean?|4ft*4ft|Constraint
+6|How you wish to control it?|Semiautomatic to automatic|Objective
+7|How long you want the machine to work continuously?|3 hours|Objective
+8|When you want it delivered?|Within 3 months|Constraint
+9|Do you want it fixed or motile?|Motile|Objective
+
+
+
 
