@@ -19,6 +19,11 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 7|How long you want the machine to work continuously?|3 hours|Objective
 8|When you want it delivered?|Within 3 months|Constraint
 9|Do you want it fixed or motile?|Motile|Objective
+10|What type of cleaning you want your bot to do?|It should sweep the floor clean and remove dust.|Objective.
+11|What do you want your machine to have?|A dust collector must be there.It should have lightweight and durable wheels|	Function 
+
+
+
 
 
 
