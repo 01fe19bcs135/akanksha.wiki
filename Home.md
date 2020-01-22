@@ -21,6 +21,12 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 9|Do you want it fixed or motile?|Motile|Objective
 10|What type of cleaning you want your bot to do?|It should sweep the floor clean and remove dust.|Objective.
 11|What do you want your machine to have?|A dust collector must be there.It should have lightweight and durable wheels|	Function 
+12|What range of motion you expect?|It should move right, left, back and forth.|Function
+13|What additional features you want?|It should avoid obstacles|Function
+14|How you want your machine to work?|It should collect dust as it moves.|Objective
+15|How you want to power it?|It should have a rechargeable battery|Objective
+16|Do you want an option for mopping?|Removing dust is the primary requirement if feasible design for mopping|Objective 
+
 
 
 
