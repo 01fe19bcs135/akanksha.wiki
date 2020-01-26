@@ -18,8 +18,11 @@ Si no|Functions
 Sub Systems identified 
 
 1.User Interface unit.
+
 2.Storage unit.
+
 3.Cleaning unit.
+
 4.Motility unit.
 
 
