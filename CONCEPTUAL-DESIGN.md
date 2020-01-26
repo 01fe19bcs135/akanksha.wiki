@@ -1,10 +1,10 @@
 
-Conceptual Design 
+**# Conceptual Design **
 
 
-Establishing Functions
+**## Establishing Functions**
 
-Si no|Functions
+**### Si no|Functions**
 ---|------------
 1|Getting started with an indicator.
 2|Multi-directional movement.
@@ -15,7 +15,7 @@ Si no|Functions
 
 
 
-Sub Systems identified 
+**## Sub Systems identified **
 
 1.User Interface unit.
 
@@ -28,9 +28,9 @@ Sub Systems identified
 
 
 
-Morphological chart
+**## Morphological chart**
 
-Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4
+**### Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4**
 ----|-----|-------|----|-----|------
 1|Indication|LED|Beeps|Digital screen| Music
 2|Mobility| Caster wheels| Omni wheels| Mecanum wheels
