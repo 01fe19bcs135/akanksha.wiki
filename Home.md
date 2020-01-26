@@ -37,7 +37,7 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 4. Must be light weight and easy to use.
 
 
-##Problem definition version 1.1
+## Problem definition version 1.1
 Design a semi-automatic floor cleaning bot which is able to do efficient cleaning being compact and user-friendly.
 
 ## List of Constraints
@@ -46,7 +46,7 @@ Design a semi-automatic floor cleaning bot which is able to do efficient cleanin
 3. The machine should be delivered within 3 months.
 4. Max cost should be Rs 3000.
 
-##Problem definition version 1.2
+## Problem definition version 1.2
 Design a semi-automatic floor cleaning bot which is able to do efficient cleaning being compact and user-friendly.
 Machine should be of 1ft*1ft.It should clean atleast 4ft by 4ft area and should work for 3hrs continuously.Budget shouldn’t exceed Rs3000.
 
