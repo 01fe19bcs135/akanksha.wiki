@@ -4,9 +4,8 @@ Conceptual Design
 
 Establishing Functions
 
-
-------|---------
 Si no|Functions
+---|------------
 1|Getting started with an indicator.
 2|Multidirectional movement.
 3|Detect obstacle and change the direction.
