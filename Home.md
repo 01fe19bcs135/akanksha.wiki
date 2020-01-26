@@ -35,21 +35,31 @@ Si.no |  Questions  |     Answers     |Objective/Constraints/Functions
 2. Motile and durable.
 3. Must have a rechargeable battery.
 4. Must be light weight and easy to use.
- 
+
+
+##Problem definition version 1.1
+Design a semi-automatic floor cleaning bot which is able to do efficient cleaning being compact and user-friendly.
+
 ## List of Constraints
 1. 1ft*1ft in size.
 2. Area to clean should be 4ft*4ft.
 3. The machine should be delivered within 3 months.
 4. Max cost should be Rs 3000.
 
-## List of Constraints
+##Problem definition version 1.2
+Design a semi-automatic floor cleaning bot which is able to do efficient cleaning being compact and user-friendly.
+Machine should be of 1ft*1ft.It should clean atleast 4ft by 4ft area and should work for 3hrs continuously.Budget shouldn’t exceed Rs3000.
+
+
+
+## List of Functions
 1. A dust collector must be there.
 2. It should have lightweight and durable wheels.
 3. It should move right, left, back and forth.
 4. It should avoid obstacles.
 
 
-## Problem definition version 1.1
+## Problem definition version 1.3
 
 Design a semi-automatic or automatic robot that runs on a battery and can sweep a smooth surface.The machine should be compact.Dimensions should 1ft*1ft and should work for 3 hours continuously. It should also collect the dust.Maximum cost of the machine should be Rs 3000. The machine should detect an obstacle and try to avoid it.
    
