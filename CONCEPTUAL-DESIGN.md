@@ -16,6 +16,7 @@ Si no|Functions
 
 
 Sub Systems identified 
+
 1.User Interface unit.
 2.Storage unit.
 3.Cleaning unit.
@@ -25,6 +26,7 @@ Sub Systems identified
 
 
 Morphological chart
+
 ----|-----|-------|----|-----|------
 Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4
 1|Indication|LED|Beeps|Digital screen| Music
