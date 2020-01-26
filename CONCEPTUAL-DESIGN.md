@@ -1,6 +1,10 @@
 
 Conceptual Design 
+
+
 Establishing Functions
+
+
 ------|---------
 Si no|Functions
 1|Getting started with an indicator.
