@@ -30,9 +30,7 @@
 
 ## Morphological chart
 ### Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4
-
 ----|-----|-------|----|-----|------
-
 1|Indication|LED|Beeps|Digital screen| Music
 2|Mobility| Caster wheels| Omni wheels| Mecanum wheels
 3|Obstacle detection| IR sensor| Ultrasonic sensor | LDR sensor| Visual equipment
