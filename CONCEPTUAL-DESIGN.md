@@ -4,7 +4,7 @@
 
 ## Establishing Functions
 
-**### Si no|Functions**
+ Si no|Functions
 ---|------------
 1|Getting started with an indicator.
 2|Multi-directional movement.
@@ -29,16 +29,14 @@
 
 
 ## Morphological chart
-### Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4
-
-----|-----|-------|----|-----|------
-
+Si no| Functions | Mean 1 | Mean 2 | Mean 3| Mean 4
+----|---------------|--------------|------------|--------------|------------
 1|Indication|LED|Beeps|Digital screen| Music
 2|Mobility| Caster wheels| Omni wheels| Mecanum wheels
 3|Obstacle detection| IR sensor| Ultrasonic sensor | LDR sensor| Visual equipment
 4|Storage| Small box| Bag
 5|Cleaning-Dust removal| Brush| Bristles| Vaccum| Dusting cloth
-|Cleaning-Mopping| Mop| Roller| Super sponge| Cloth piece
+6|Cleaning-Mopping| Mop| Roller| Super sponge| Cloth piece
 
 
 
