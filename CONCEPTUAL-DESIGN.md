@@ -14,6 +14,24 @@
 7|Indicate process start and completion.
 
 
+Design idea no | Objective |Score given| Justification
+---|----|------|--
+1|Aesthetics|Datum|Looks simple.
+1|Ease of Use|Datum|Removes fine dust efficiently
+1|Portability|Datum|It is portable
+1|Use of standard parts|Datum|All parts except the fan are easily available
+1|Cost|Datum|Caterpillar tracks are costly.
+2|Aesthetics|++|Looks very attractive
+2|Ease of use|+|Removes dust efficiently
+2|Portability|0|It is a bit large
+2|Use of standard parts|++|Parts are easily available and requires less modification.
+2|Cost|+|Caster wheels are less expensive.
+
+
+
+
+
+
 
 ## Sub Systems identified 
 
